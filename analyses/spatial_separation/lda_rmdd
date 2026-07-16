@@ -1,0 +1,240 @@
+Subject: 8001
+observation dim: 66
+accuracy score: 0.45
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.45
+Subject: 8002
+observation dim: 66
+accuracy score: 0.4625
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.45625000000000004
+Subject: 8003
+observation dim: 66
+accuracy score: 0.475
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.4625000000000001
+Subject: 8004
+observation dim: 66
+accuracy score: 0.4
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.446875
+Subject: 8005
+observation dim: 66
+accuracy score: 0.4625
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.45
+Subject: 8006
+observation dim: 66
+accuracy score: 0.4625
+parameters: {'lda__shrinkage': 0.8, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.45208333333333334
+Subject: 8007
+observation dim: 66
+accuracy score: 0.4
+parameters: {'lda__shrinkage': 0.9, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.4446428571428571
+Subject: 8008
+observation dim: 66
+accuracy score: 0.4625
+parameters: {'lda__shrinkage': 0.9, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.446875
+Subject: 8009
+observation dim: 66
+accuracy score: 0.375
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.4388888888888889
+Subject: 8010
+observation dim: 66
+accuracy score: 0.425
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.4375
+Subject: 8011
+observation dim: 66
+accuracy score: 0.425
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.43636363636363634
+Subject: 8012
+observation dim: 66
+accuracy score: 0.4625
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.43854166666666666
+Subject: 8013
+observation dim: 66
+accuracy score: 0.4875
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.4423076923076923
+Subject: 8014
+observation dim: 66
+accuracy score: 0.425
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.44107142857142856
+Subject: 8015
+observation dim: 66
+accuracy score: 0.4
+parameters: {'lda__shrinkage': 0.2, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.43833333333333335
+Subject: 8017
+observation dim: 66
+accuracy score: 0.4625
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.43984375
+Subject: 8018
+observation dim: 66
+accuracy score: 0.5
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.44338235294117645
+Subject: 8019
+observation dim: 66
+accuracy score: 0.4375
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.44305555555555554
+Subject: 8020
+observation dim: 66
+accuracy score: 0.3875
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.4401315789473684
+Subject: 8021
+observation dim: 66
+accuracy score: 0.4125
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.4387499999999999
+Subject: 8022
+observation dim: 66
+accuracy score: 0.4875
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.44107142857142856
+Subject: 8023
+observation dim: 66
+accuracy score: 0.3875
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.43863636363636355
+Subject: 8024
+observation dim: 66
+accuracy score: 0.4375
+parameters: {'lda__shrinkage': 0.9, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.43858695652173907
+Subject: 8026
+observation dim: 66
+accuracy score: 0.525
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.4421875
+Subject: 8027
+observation dim: 66
+accuracy score: 0.5375
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.446
+Subject: 8028
+observation dim: 66
+accuracy score: 0.5125
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.44855769230769227
+Subject: 8029
+observation dim: 66
+accuracy score: 0.45
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.44861111111111107
+Subject: 8030
+observation dim: 66
+accuracy score: 0.4125
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.44732142857142854
+Subject: 8031
+observation dim: 66
+accuracy score: 0.45
+parameters: {'lda__shrinkage': 0.5, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.4474137931034482
+Subject: 8032
+observation dim: 66
+accuracy score: 0.5
+parameters: {'lda__shrinkage': None, 'lda__solver': 'lsqr'}
+number test samples: 64
+
+
+Average accuracy score: 0.4491666666666666

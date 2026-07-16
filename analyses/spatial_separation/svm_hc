@@ -1,0 +1,240 @@
+Subject: 9001
+observation dim: 66
+accuracy score: 0.6125
+parameters: {'svm__C': 100, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.6125
+Subject: 9002
+observation dim: 66
+accuracy score: 0.875
+parameters: {'svm__C': 1, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.74375
+Subject: 9003
+observation dim: 66
+accuracy score: 0.575
+parameters: {'svm__C': 1, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.6875
+Subject: 9004
+observation dim: 66
+accuracy score: 0.7875
+parameters: {'svm__C': 10, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7125
+Subject: 9005
+observation dim: 66
+accuracy score: 0.725
+parameters: {'svm__C': 10, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7150000000000001
+Subject: 9007
+observation dim: 66
+accuracy score: 0.8625
+parameters: {'svm__C': 10, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7395833333333334
+Subject: 9008
+observation dim: 66
+accuracy score: 0.725
+parameters: {'svm__C': 10, 'svm__degree': 4, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7374999999999999
+Subject: 9009
+observation dim: 66
+accuracy score: 0.725
+parameters: {'svm__C': 10, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7359374999999999
+Subject: 9010
+observation dim: 66
+accuracy score: 0.7125
+parameters: {'svm__C': 100, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7333333333333333
+Subject: 9011
+observation dim: 66
+accuracy score: 0.775
+parameters: {'svm__C': 100, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7375
+Subject: 9012
+observation dim: 66
+accuracy score: 0.475
+parameters: {'svm__C': 100, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7136363636363636
+Subject: 9013
+observation dim: 66
+accuracy score: 0.7875
+parameters: {'svm__C': 1, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7197916666666666
+Subject: 9015
+observation dim: 66
+accuracy score: 0.7125
+parameters: {'svm__C': 1, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7192307692307692
+Subject: 9016
+observation dim: 66
+accuracy score: 0.7125
+parameters: {'svm__C': 10, 'svm__degree': 4, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.71875
+Subject: 9017
+observation dim: 66
+accuracy score: 0.825
+parameters: {'svm__C': 10, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7258333333333333
+Subject: 9018
+observation dim: 66
+accuracy score: 0.875
+parameters: {'svm__C': 10, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.73515625
+Subject: 9019
+observation dim: 66
+accuracy score: 0.6875
+parameters: {'svm__C': 1, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7323529411764705
+Subject: 9020
+observation dim: 66
+accuracy score: 0.7625
+parameters: {'svm__C': 1, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7340277777777777
+Subject: 9022
+observation dim: 66
+accuracy score: 0.825
+parameters: {'svm__C': 10, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7388157894736841
+Subject: 9023
+observation dim: 66
+accuracy score: 0.7125
+parameters: {'svm__C': 10, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7374999999999999
+Subject: 9024
+observation dim: 66
+accuracy score: 0.875
+parameters: {'svm__C': 1, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.744047619047619
+Subject: 9025
+observation dim: 66
+accuracy score: 0.8
+parameters: {'svm__C': 1, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.746590909090909
+Subject: 9026
+observation dim: 66
+accuracy score: 0.75
+parameters: {'svm__C': 10, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7467391304347825
+Subject: 9027
+observation dim: 66
+accuracy score: 0.7125
+parameters: {'svm__C': 10, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7453124999999999
+Subject: 9028
+observation dim: 66
+accuracy score: 0.65
+parameters: {'svm__C': 1, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7414999999999999
+Subject: 9029
+observation dim: 66
+accuracy score: 0.7125
+parameters: {'svm__C': 1, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7403846153846152
+Subject: 9030
+observation dim: 66
+accuracy score: 0.7
+parameters: {'svm__C': 1, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7388888888888887
+Subject: 9031
+observation dim: 66
+accuracy score: 0.575
+parameters: {'svm__C': 1, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7330357142857141
+Subject: 9032
+observation dim: 66
+accuracy score: 0.75
+parameters: {'svm__C': 1, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7336206896551722
+Subject: 9033
+observation dim: 66
+accuracy score: 0.8375
+parameters: {'svm__C': 10, 'svm__degree': 2, 'svm__kernel': 'poly'}
+number test samples: 64
+
+
+Average accuracy score: 0.7370833333333331
